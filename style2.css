@@ -1,0 +1,330 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#111;
+  font-family:'Poppins',sans-serif;
+  display:flex;
+  justify-content:center;
+  padding:20px;
+}
+
+.container{
+  width:1300px;
+  background:#f7f1ea;
+  border-radius:25px;
+  padding:30px 40px;
+}
+
+/* NAVBAR */
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  font-size:40px;
+  font-style:italic;
+  font-weight:700;
+}
+
+.nav-links{
+  display:flex;
+  gap:35px;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:#111;
+  font-size:14px;
+  font-weight:600;
+}
+
+.search{
+  background:#fff;
+  padding:12px 20px;
+  border-radius:30px;
+}
+
+.search input{
+  border:none;
+  outline:none;
+  background:none;
+}
+
+/* HERO */
+
+.hero{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-top:40px;
+  gap:30px;
+}
+
+/* LEFT */
+
+.left{
+  flex:1;
+}
+
+.tag{
+  display:inline-block;
+  background:#e7efd8;
+  color:#5b7d32;
+  padding:10px 18px;
+  border-radius:30px;
+  margin-bottom:25px;
+  font-size:13px;
+}
+
+.left h1{
+  font-family:'Anton',sans-serif;
+  font-size:82px;
+  line-height:85px;
+  margin-bottom:20px;
+}
+
+.left h1 span{
+  color:#2f7d32;
+}
+
+.desc{
+  color:#666;
+  margin-bottom:30px;
+  max-width:450px;
+}
+
+/* BUTTONS */
+
+.buttons{
+  display:flex;
+  align-items:center;
+  gap:20px;
+  margin-bottom:35px;
+}
+
+.cart-btn{
+  background:#111;
+  color:#fff;
+  border:none;
+  padding:18px 30px;
+  border-radius:40px;
+  cursor:pointer;
+  font-weight:600;
+}
+
+.qty{
+  display:flex;
+  align-items:center;
+  gap:20px;
+  background:#fff;
+  padding:15px 22px;
+  border-radius:40px;
+}
+
+/* FEATURES */
+
+.features{
+  display:flex;
+  gap:30px;
+}
+
+.feature{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.icon{
+  width:45px;
+  height:45px;
+  border-radius:50%;
+  background:#fff;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* CENTER */
+
+.center{
+  flex:1;
+  position:relative;
+  display:flex;
+  justify-content:center;
+}
+
+.circle{
+  width:480px;
+  height:480px;
+  background:#dfe9cb;
+  border-radius:50%;
+  position:absolute;
+  top:30px;
+}
+
+.chips{
+  width:380px;
+  position:relative;
+  z-index:2;
+  transform:rotate(-8deg);
+  object-fit:contain;
+}
+
+.sticker1{
+  position:absolute;
+  top:240px;
+  left:20px;
+  background:#f7b733;
+  padding:15px 30px;
+  font-size:42px;
+  font-weight:700;
+  border:3px solid #111;
+  border-radius:10px;
+  transform:rotate(-8deg);
+  z-index:3;
+}
+
+.sticker2{
+  position:absolute;
+  top:320px;
+  left:80px;
+  background:#e53935;
+  color:#fff;
+  padding:15px 30px;
+  font-size:38px;
+  font-weight:700;
+  border:3px solid #111;
+  border-radius:10px;
+  transform:rotate(-8deg);
+  z-index:3;
+}
+
+/* RIGHT */
+
+.right{
+  width:260px;
+  display:flex;
+  flex-direction:column;
+  gap:25px;
+}
+
+.info{
+  display:flex;
+  gap:15px;
+}
+
+.info-icon{
+  width:60px;
+  height:60px;
+  border-radius:50%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:#fff;
+  font-size:24px;
+}
+
+.green{background:#2e7d32;}
+.red{background:#e53935;}
+.orange{background:#ff9800;}
+
+/* PRODUCTS */
+
+.products{
+  margin-top:40px;
+  background:linear-gradient(to right,#1c7a46,#116530);
+  padding:30px;
+  border-radius:30px;
+  display:flex;
+  gap:25px;
+  align-items:center;
+}
+
+.product-title{
+  width:220px;
+  color:#fff;
+}
+
+.product-title h2{
+  font-size:40px;
+}
+
+.product-card{
+  background:#fff;
+  border-radius:20px;
+  padding:18px;
+  width:230px;
+}
+
+.product-card img{
+  width:100%;
+  height:160px;
+  object-fit:contain;
+}
+
+.product-card h3{
+  margin:10px 0;
+}
+
+.price{
+  font-weight:700;
+  margin-bottom:10px;
+}
+
+.order{
+  background:#e53935;
+  color:#fff;
+  border:none;
+  padding:12px 18px;
+  border-radius:25px;
+  cursor:pointer;
+}
+
+/* MOBILE */
+
+@media(max-width:1100px){
+
+  .hero{
+    flex-direction:column;
+  }
+
+  .products{
+    flex-wrap:wrap;
+  }
+
+}
+
+@media(max-width:700px){
+
+  .left h1{
+    font-size:55px;
+    line-height:60px;
+  }
+
+  .navbar{
+    flex-direction:column;
+    gap:20px;
+  }
+
+  .nav-links{
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+
+  .chips{
+    width:260px;
+  }
+
+  .circle{
+    width:320px;
+    height:320px;
+  }
+
+}
